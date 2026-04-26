@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sudoku</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Classic number puzzle</p>
+        <h1>Sudoku</h1>
+      </div>
+      <div class="stats" aria-label="Game stats">
+        <span id="timer">00:00</span>
+        <span id="mistakes">Mistakes: 0</span>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Game controls">
+      <label>
+        Difficulty
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+          <option value="expert">Expert</option>
+        </select>
+      </label>
+      <button id="new-game">New game</button>
+      <button id="check">Check</button>
+      <button id="hint">Hint</button>
+      <button id="reset">Reset</button>
+    </section>
+
+    <section class="game-wrap">
+      <div id="board" class="board" role="grid" aria-label="Sudoku board"></div>
+      <div class="side-panel">
+        <p id="message" class="message" aria-live="polite">Select a cell, then choose a number.</p>
+        <div class="number-pad" aria-label="Number pad">
+          <button data-number="1">1</button>
+          <button data-number="2">2</button>
+          <button data-number="3">3</button>
+          <button data-number="4">4</button>
+          <button data-number="5">5</button>
+          <button data-number="6">6</button>
+          <button data-number="7">7</button>
+          <button data-number="8">8</button>
+          <button data-number="9">9</button>
+          <button data-number="0" class="wide">Clear</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
